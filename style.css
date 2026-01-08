@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Assistant,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif; 
+}
+
+/* HEADER section */
+
+header{
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: white;
+    border-bottom: 1px solid lightgray;
+}
+.logo_container img{
+    width: 59px;
+    height: 50px;
+    background-size: cover;
+}
+nav{
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+nav a{
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    color: black;
+    padding: 26px 0;
+    border-bottom: 3px solid transparent;
+}
+nav a:hover{
+    border-bottom: 3px solid #9f1c3a;
+}
+.search_bar input{
+    width: 400px;
+    height: 35px;
+    min-width: 200px;
+    color: #696e79;
+    background-color: #f5f5f6;
+    border-radius: 6px;
+    border: 1px solid gray;
+    padding-left: 15px;
+}
+.action_bar{
+    display: flex;
+    gap: 15px;
+    font-size: 13px;
+}
+.action_bar i{
+    padding-left: 7px;
+}
+
+/* MAIN section */
+
+.hero_section img{
+    width: 100%;
+    padding: 50px 0;
+}
+.category_heading{
+    text-transform: uppercase;
+    color: #3e4152;
+    letter-spacing: .15em;
+    font-size: 1.8em;
+    margin: 50px 0 10px 30px;
+    max-height: 5em;
+    font-weight: 700;
+}
+.category_container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 50px;
+}
+.offer_container{
+    display: flex;
+    gap: 1px;
+    flex-wrap: wrap;
+    padding-block: 50px;
+    padding-inline: 95px;
+}
+
+
+/* FOOTER section */
+
+.footer_container{
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.footer_section{
+    display: flex;
+    flex-direction: column;
+}
+.footer_section h3{
+    color: #282c3f;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+.footer_section a{
+    color: #696b79;
+    font-size: 15px;
+    text-decoration: none;
+    padding-bottom: 5px;
+}
+.footer_part1{
+    color: #696b79;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+.footer_part i{
+    font-size: 27px;
+    color: #282c3f;
+}
+.footer_part span{
+    font-weight: 600;
+}
+.footer_part2 h4{
+    color: #282c3f;
+    font-size: 14px;
+    margin-top: 50px;
+}
+.icons{
+    color: #696b79;
+    font-size: 30px;
+}
